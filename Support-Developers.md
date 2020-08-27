@@ -14,4 +14,4 @@ Here is the developer list who have already got the free token:
 
 | Developer | Bio | Chatbot Scenario |
 |    :---:    | :---          | :---          |
-|![Peter Zhang](https://avatars1.githubusercontent.com/u/831839?s=460&v=4)<br />[Peter Zhang](https://github.com/zhangchunsheng) | I am a full-stack Software Engineer in Beijing. | I will let fastcfs run with k8s. |
+|![Peter Zhang](https://avatars1.githubusercontent.com/u/831839?s=80&v=4)<br />[Peter Zhang](https://github.com/zhangchunsheng) | I am a full-stack Software Engineer in Beijing. | I will let fastcfs run with k8s. |
