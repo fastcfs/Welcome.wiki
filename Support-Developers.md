@@ -10,7 +10,7 @@ Thank you to all our backers! 🙏 [[Become a backer](https://opencollective.com
 
 
 ### Support Developers List
-Here is the developer list who have already got the free token:
+Here is the developer list who have already join us:
 
 | Developer | Bio | Chatbot Scenario |
 |    :---:    | :---          | :---          |
