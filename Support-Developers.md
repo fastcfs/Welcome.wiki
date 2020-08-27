@@ -12,6 +12,6 @@ Thank you to all our backers! 🙏 [[Become a backer](https://opencollective.com
 ### Support Developers List
 Here is the developer list who have already join us:
 
-| Developer | Bio | Chatbot Scenario |
+| Developer | Bio | Fastcfs Scenario |
 |    :---:    | :---          | :---          |
 |![Peter Zhang](https://avatars1.githubusercontent.com/u/831839?s=80&v=4)<br />[Peter Zhang](https://github.com/zhangchunsheng) | I am a full-stack Software Engineer in Beijing. | I will let fastcfs run with k8s. |
